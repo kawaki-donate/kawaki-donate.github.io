@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100923">
+<title>KAWAKI | DONATE</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;padding:24px;display:grid;place-items:center;color:#fff;font-family:Inter,Arial,sans-serif;background:radial-gradient(ellipse at 50% 0%,#44206f 0%,#160d2b 42%,#080713 100%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background-image:radial-gradient(#c99aff 1px,transparent 1px);background-size:42px 42px;opacity:.13}
+.panel{position:relative;width:min(100%,470px);padding:30px 22px;border:1px solid #a45cff;border-radius:26px;background:rgba(17,13,36,.92);box-shadow:0 0 45px #913cff45;text-align:center}
+.pill{display:inline-block;padding:8px 16px;border:1px solid #9d5bff;border-radius:30px;color:#dfc5ff;font-size:10px;letter-spacing:3px}
+.symbol{font-size:64px;margin:22px 0 10px;filter:drop-shadow(0 0 18px #a34dff);animation:float 3s ease-in-out infinite}
+h1{font:900 clamp(30px,8vw,42px) Orbitron,sans-serif;color:#c99aff;text-shadow:0 0 22px #963cff}
+.sub{margin:10px 0 25px;color:#b9afca;font-size:13px;letter-spacing:1px}
+.spark{color:#c99aff;letter-spacing:8px;margin-bottom:18px}
+.card{padding:21px 16px;margin:14px 0;border:1px solid #65409a;border-radius:18px;background:linear-gradient(145deg,#292044,#1b1730)}
+h2{font-size:14px;color:#d5b4ff;margin-bottom:15px;letter-spacing:1px}
+.number{font-size:clamp(22px,6vw,28px);font-weight:900;letter-spacing:1px;margin-bottom:8px}
+.name{font-size:13px;color:#b9afca}
+button,.telegram{display:block;width:100%;margin-top:16px;padding:15px;border:0;border-radius:12px;font-weight:900;font-size:13px;text-decoration:none;cursor:pointer;transition:.2s}
+button{color:white;background:linear-gradient(90deg,#7937e9,#bd55ff);box-shadow:0 5px 22px #963cff44}
+.telegram{color:white;background:linear-gradient(90deg,#087ebc,#20a9e9)}
+button:hover,.telegram:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.note{min-height:18px;margin-top:10px;color:#d8c2ff;font-size:12px}
+footer{margin-top:24px;color:#8f86a5;font-size:10px;letter-spacing:2px;line-height:1.8}
+</style>
+</head>
+<body>
+<main class="panel">
+  <div class="pill">WELCOME TO MY WORLD</div>
+  <div class="symbol">🌌</div>
+  <h1>KAWAKI</h1>
+  <p class="sub">SUPPORT MY STREAM ✦ THANK YOU!</p>
+  <div class="spark">✦ ✧ ✦ ✧ ✦</div>
+
+  <section class="card">
+    <h2>💜 DONATE / ПОДДЕРЖАТЬ</h2>
+    <div class="number">777 383 06 96</div>
+    <div class="name">Бакдаулет.К</div>
+    <button id="copyBtn" type="button">СКОПИРОВАТЬ НОМЕР</button>
+    <div class="note" id="message" aria-live="polite"></div>
+  </section>
+
+  <section class="card">
+    <h2>✈️ МОЙ TELEGRAM</h2>
+    <div class="name">@kawaki_kw</div>
+    <a class="telegram" href="https://t.me/kawaki_kw" target="_blank" rel="noopener noreferrer">ОТКРЫТЬ TELEGRAM ↗</a>
+  </section>
+
+  <footer>CREATED BY KAWAKI<br>THANK YOU FOR YOUR SUPPORT ♥</footer>
+</main>
+<script>
+document.getElementById('copyBtn').addEventListener('click', async () => {
+  const message = document.getElementById('message');
+  try {
+    await navigator.clipboard.writeText('7773830696');
+    message.textContent = 'Номер скопирован ♥';
+  } catch {
+    message.textContent = 'Номер: 777 383 06 96';
+  }
+});
+</script>
+</body>
+</html>
